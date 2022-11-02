@@ -2,10 +2,10 @@
 
 ## This app has 4 workflow environments namely:
 
-* [`Development`](https://github.com/atlp-rwanda/atlp-pulse-fn/wiki/Workflows#The dev environment.)
-* [`Review`](https://github.com/atlp-rwanda/atlp-pulse-fn/wiki/Workflows#The review environment.)
-* [`Staging`](https://github.com/atlp-rwanda/atlp-pulse-fn/wiki/Workflows#The staging environment.)
-* [`Development`](https://github.com/atlp-rwanda/atlp-pulse-fn/wiki/Workflows#The production environment.)
+* [`Development`](https://github.com/atlp-rwanda/atlp-pulse-fn/wiki/Workflows#The-dev-environment.)
+* [`Review`](https://github.com/atlp-rwanda/atlp-pulse-fn/wiki/Workflows#The-review-environment.)
+* [`Staging`](https://github.com/atlp-rwanda/atlp-pulse-fn/wiki/Workflows#The-staging-environment.)
+* [`Development`](https://github.com/atlp-rwanda/atlp-pulse-fn/wiki/Workflows#The-production-environment.)
 
 1. ### The dev environment.
 
